@@ -1,0 +1,25 @@
+<main id="main" class="contact-page">
+    <section class="contact-page-hero" id="top" data-header-tone="dark" aria-labelledby="contact-title">
+        <div class="contact-page-heading"><p class="eyebrow">AÇIKHAVADA / YENİ BİR BAŞLANGIÇ</p><h1 id="contact-title">İLETİŞİM</h1></div>
+        <div class="contact-page-statement"><h2><span class="contact-parallax-line">BİRLİKTE</span> <span class="contact-parallax-line red">GÖRÜNÜR</span> <span class="contact-parallax-line">OLALIM.</span></h2><a class="contact-down" href="#bilgiler" aria-label="İletişim bilgilerine git">↓</a></div>
+    </section>
+
+    <section class="contact-company" id="bilgiler" data-header-tone="dark" aria-label="Şirket ve iletişim bilgileri">
+        <div><h2 class="eyebrow">ŞİRKET</h2><p>AÇIKHAVADA ART MEDYA PLANLAMA<br>VE SATIN ALMA HİZMETLERİ LTD. ŞTİ.</p></div>
+        <div><h2 class="eyebrow">ADRES</h2><address>İ.Ü. Entertech Teknokent<br>Sarıgül Sok. No:35/3/24<br>Avcılar / İstanbul</address></div>
+        <div><h2 class="eyebrow">İLETİŞİM</h2><a href="tel:05444520571">0544 452 05 71 <span aria-hidden="true">↗</span></a><a href="mailto:iletisim@acikhavada.com">iletisim@acikhavada.com <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="contact-form-section" data-header-tone="dark" aria-labelledby="contact-form-title">
+        <div class="contact-form-intro"><p class="eyebrow">BİR FİKİRLE BAŞLAR.</p><h2 id="contact-form-title">Sizi dinliyoruz<span class="red">.</span></h2><p>Markanızdan, fikrinizden, şehirde bırakmak istediğiniz izden bahsedin.</p><p id="contact-form-help" class="contact-form-help">Form, e-posta uygulamanızda bir mesaj taslağı açar. Göndermeden önce mesajınızı gözden geçirebilirsiniz.</p></div>
+        <form class="contact-inquiry-form" id="contact-form" action="mailto:iletisim@acikhavada.com" method="post" enctype="text/plain" aria-describedby="contact-form-help">
+            <div class="contact-field"><label for="contact-name">Ad Soyad <span aria-hidden="true">*</span></label><input id="contact-name" name="name" autocomplete="name" required maxlength="120" placeholder="Adınız ve soyadınız"></div>
+            <div class="contact-field"><label for="contact-email">E-posta <span aria-hidden="true">*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="ornek@firma.com"></div>
+            <div class="contact-field"><label for="contact-phone">Telefon</label><input id="contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="05__ ___ __ __"></div>
+            <div class="contact-field"><label for="contact-company">Firma</label><input id="contact-company" name="company" autocomplete="organization" maxlength="160" placeholder="Firmanızın adı"></div>
+            <div class="contact-field contact-field-wide"><label for="contact-message">Mesaj <span aria-hidden="true">*</span></label><textarea id="contact-message" name="message" required maxlength="3000" rows="4" placeholder="Birlikte neler yapabiliriz?"></textarea></div>
+            <div class="contact-form-actions"><span>* Zorunlu alanlar</span><button type="submit">MESAJ GÖNDER <span aria-hidden="true">→</span></button></div>
+            <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</main>

@@ -1,0 +1,8 @@
+# About page visual
+
+Tool: built-in imagegen. Original generated asset, not documentary photography.
+Saved asset: assets/images/about-istanbul-panorama.png (2164 × 727).
+
+## Final prompt
+
+Create a finished photographic website asset, not a UI mockup. Use case: ads-marketing. A very wide panoramic image band for the premium Istanbul outdoor advertising creative studio Açıkhavada, intended to sit on a black website. Aspect ratio approximately 3:1, landscape, high resolution. An original cinematic urban visual manifesto showing brands connecting to the rhythm of Istanbul: left portion a contemporary metro concourse with a descending escalator, a luminous outdoor-advertising wall panel and a few people with tasteful motion blur; seamlessly transitioning through architectural shadows into a central Istanbul avenue with a large horizontal billboard, light traffic and Bosphorus suspension bridge glimpsed in the distance; right portion a waterside citylight advertising panel and a restrained modern digital facade. Coherent sophisticated editorial photography / architectural montage, not a busy collage, no diagonal split panels. Blue hour, warm amber street lamps, deep black shadows, wet pavement with subtle reflections, real textures, rich charcoal and restrained #ed220d vermilion accents on the media surfaces. Media surfaces show minimalist abstract vermilion-and-ivory graphic compositions, NO TEXT, NO LETTERS, NO BRAND LOGOS. Large clean compositions, no crowded skyline, no science fiction. Edge-to-edge photographic image with no black bars, no borders, no rounded corners, no UI, no captions. User reference provides mood only, do not duplicate its composition or its text. Save the resulting asset for use in the local website.

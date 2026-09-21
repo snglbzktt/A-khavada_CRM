@@ -1,0 +1,131 @@
+{
+  "checked": "2026-09-21",
+  "brands": [
+    {
+      "id": "flo",
+      "name": "FLO",
+      "file": "flo.svg",
+      "source": "https://www.flo.com.tr/pub/assets/flo-v2/images/flo-logo.svg"
+    },
+    {
+      "id": "lcw",
+      "name": "LC Waikiki",
+      "file": "lcw.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/LC_Waikiki_logo.svg"
+    },
+    {
+      "id": "enpara",
+      "name": "Enpara.com",
+      "file": "enpara-display.svg",
+      "source": "https://www.enpara.com/images/default-source/kraken/general/eplogo.png?sfvrsn=828f4159_3"
+    },
+    {
+      "id": "pepsi",
+      "name": "Pepsi",
+      "file": "pepsi.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pepsi_2023.svg",
+      "reference": "https://www.pepsico.com/en/media"
+    },
+    {
+      "id": "loreal",
+      "name": "L’Oréal",
+      "file": "loreal.svg",
+      "source": "https://www.loreal.com/tr-tr/turkey/",
+      "note": "Resmi sitedeki L’Oréal Groupe vektör logosu."
+    },
+    {
+      "id": "bilfen",
+      "name": "Bilfen",
+      "file": "bilfen.png",
+      "source": "https://images.seeklogo.com/logo-png/30/1/bilfen-egitim-kurumlari-logo-png_seeklogo-308305.png",
+      "note": "Resmi site dosyasına erişilemedi; Bilfen Eğitim Kurumları logo arşivi kullanıldı. Güncelliği resmi dosyayla teyit edilemedi."
+    },
+    {
+      "id": "turkcell",
+      "name": "Turkcell",
+      "file": "turkcell-display.svg",
+      "source": "https://ffo3gv1cf3ir.merlincdn.net/SiteAssets/Bireysel/Navigasyon/turkcell-logo.png",
+      "note": "Resmi ana sayfada kullanılan güncel amblem."
+    },
+    {
+      "id": "vodafone",
+      "name": "Vodafone",
+      "file": "vodafone.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vodafone_logo_2017.svg"
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "file": "ikea.svg",
+      "source": "https://cdn.ikea.com.tr/_assets/img/logo.svg"
+    },
+    {
+      "id": "colins",
+      "name": "Colin’s",
+      "file": "colins-display.svg",
+      "source": "https://static-colinstr.mncdn.com/Themes/Branch/Content/images/logo.png?v=1.0.1.159"
+    },
+    {
+      "id": "lg",
+      "name": "LG",
+      "file": "lg.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/LG_logo_%282014%29.svg"
+    },
+    {
+      "id": "finish",
+      "name": "Finish",
+      "file": "finish-display.svg",
+      "source": "https://eu-images.contentstack.com/v3/assets/blt4dde3b0988d0aae1/blt5c8c2def2fbf7e6b/67eb20ee77ee599a6247f0e0/RB3_FINISH_lockup_RGB_v01.webp?width=300"
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "file": "toyota.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Toyota_logo.svg"
+    },
+    {
+      "id": "got",
+      "name": "HBO / Game of Thrones",
+      "file": "got-display.svg",
+      "source": "https://beam-images.warnermediacdn.com/2026-05/got-aniversary-tt.png?host=wbd-dotcom-drupal-prd-us-east-1.s3.amazonaws.com&w=960",
+      "note": "Resmi HBO sayfasındaki 2026 / 15. yıl görsel kimliği; HBO Original ibaresini içerir."
+    },
+    {
+      "id": "acibadem",
+      "name": "Acıbadem",
+      "file": "acibadem.png",
+      "source": "https://webcdn2.acibadem.com.tr/media/umjar4o1/white-logo.png"
+    },
+    {
+      "id": "snickers",
+      "name": "Snickers",
+      "file": "snickers.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Snickers_2025.svg?download=1"
+    },
+    {
+      "id": "lays",
+      "name": "Lay’s",
+      "file": "lays.png",
+      "source": "https://digitalassets.pepsico.com/asset/0e4c0f8b-f3c3-456b-a6ed-5b0979c9ac66/Presentation-PNG/lays-logo-global-fullcolor-2025.png",
+      "reference": "https://www.pepsico.com/brands/lays"
+    },
+    {
+      "id": "ariel",
+      "name": "Ariel",
+      "file": "ariel-display.svg",
+      "source": "https://www.ariel.co.uk/en-gb/static/images/logo.png"
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes-Benz",
+      "file": "mercedes.svg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mercedes-Benz_%282025%29.svg"
+    },
+    {
+      "id": "sarar",
+      "name": "Sarar",
+      "file": "sarar-display.svg",
+      "source": "https://sarar.tsoft.biz/Data/EditorFiles/TASARIM/interaktif-vitrin/srr-logo.png"
+    }
+  ]
+}

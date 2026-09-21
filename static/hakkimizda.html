@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Fikirleri şehrin içine taşıyoruz. Şehir hareket eder. Markanız onunla birlikte yaşar.">
+    <meta property="og:title" content="Hakkımızda — Açıkhavada">
+    <meta property="og:description" content="Fikirleri şehrin içine taşıyoruz.">
+    <meta property="og:type" content="website">
+    <title>Hakkımızda — Açıkhavada</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+</head>
+<body class="about-page">
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header" data-tone="dark">
+    <a class="brand" href="./#top" aria-label="Açıkhavada — ana sayfa">
+                    <span class="brand-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 380" fill="none">
+  <path fill="currentColor" d="M54 0 0 54v162l54 54V0Z"/>
+  <path fill="#404040" d="M54 0h264v54H54z"/>
+  <path fill="currentColor" d="m318 0 54 54v270l-54 54V0Z"/>
+  <path fill="#ed220d" d="M54 216h216l-54 54H54v-54Z"/>
+</svg>
+</span>
+                <span>açıkhava<span class="brand-ending">da</span><span class="brand-dot">®</span></span>
+    </a>
+    <a class="panel-home" href="./#top">ANA SAYFA</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Menüyü aç"><span></span><span></span></button>
+    <nav id="main-navigation" aria-label="Ana menü">
+        <a href="./#top">Anasayfa</a>
+        <a href="hakkimizda.html" aria-current="page">Hakkımızda</a>
+        <a href="./#calismalar">Çalışmalarımız</a>
+        <a href="blog.html">Blog</a><a href="iletisim.html">İletişim<span aria-hidden="true"> ↗</span></a>
+        <div class="panel-channels"><span>SOSYAL</span><p>INSTAGRAM <small>Yakında</small></p><p>LINKEDIN <small>Yakında</small></p></div>
+        <span class="mobile-menu-note">Şehrin görünen yüzü.</span>
+    </nav>
+</header>
+<main id="main" class="about-editorial">
+    <section class="about-opening" id="top" data-header-tone="dark" aria-labelledby="about-title">
+        <div class="about-heading">
+            <h1 id="about-title">Hakkımızda</h1>
+        </div>
+        <div class="about-manifesto">
+            <h2>Markaların yalnızca görünür olmasıyla yetinmiyoruz. Hatırlanmasını, konuşulmasını ve şehirle gerçek bir bağ kurmasını istiyoruz.</h2>
+        </div>
+    </section>
+
+    <div class="about-category-row">
+        <span class="about-jump-label">(KEŞFET)</span>
+        <div class="about-tabs" role="tablist" aria-label="Açıkhavada hakkında">
+            <button id="tab-values" role="tab" aria-selected="true" aria-controls="panel-values" type="button">DEĞERLERİMİZ</button>
+            <button id="tab-team" role="tab" aria-selected="false" aria-controls="panel-team" tabindex="-1" type="button">EKİBİMİZ</button>
+            <button id="tab-locations" role="tab" aria-selected="false" aria-controls="panel-locations" tabindex="-1" type="button">KONUMLAR</button>
+            <button id="tab-media" role="tab" aria-selected="false" aria-controls="panel-media" tabindex="-1" type="button">MECRALAR</button>
+            <button id="tab-projects" role="tab" aria-selected="false" aria-controls="panel-projects" tabindex="-1" type="button">ÇALIŞMALARIMIZ</button>
+        </div>
+    </div>
+    <figure class="about-panorama" data-header-tone="dark">
+        <img src="assets/images/about-istanbul-panorama.png" width="2164" height="727" alt="İstanbul’un ritmi: metro ve yürüyen merdivenlerden billboardlara, şehir ışıklarından Boğaz’a uzanan sinematik açıkhava manzarası." fetchpriority="high">
+    </figure>
+
+    <section class="about-details-section" data-header-tone="dark" aria-label="Açıkhavada’yı tanıyın">
+        <div id="panel-values" class="about-tab-panel" role="tabpanel" aria-labelledby="tab-values" tabindex="0">
+            <div><p class="eyebrow">HAKKIMIZDA <span class="about-panel-label">DEĞERLERİMİZ</span></p><h2>Fikirleri şehrin<br>içine taşıyoruz<span class="red">.</span></h2></div>
+            <div class="about-long-copy">
+                <p>Markaların yalnızca görünür olmasıyla yetinmiyoruz.<br>Hatırlanmasını, konuşulmasını ve şehirle gerçek bir bağ kurmasını istiyoruz.</p>
+                <p>Açıkhavayı bir reklam alanından daha fazlası olarak görüyoruz.<br>Doğru fikir, doğru lokasyon ve doğru zamanlama bir araya geldiğinde; şehrin kendisi güçlü bir iletişim aracına dönüşür.</p>
+                <p>Biz; stratejiyi yaratıcılıkla, teknolojiyi deneyimle ve farklı bakış açılarını ortak bir fikirde buluşturan bir ekibiz.</p>
+                <p>Hazır çözümler üretmiyoruz.<br>Her marka için yeniden düşünüyor, yeniden tasarlıyor ve en doğru yolu birlikte oluşturuyoruz.</p>
+                <p>Daha cesur fikirler.<br>Daha güçlü temaslar.<br>Daha sürdürülebilir bir gelecek.</p>
+                <p><strong>Şehir hareket eder. Markanız onunla birlikte yaşar.</strong></p>
+            </div>
+        </div>
+        <div id="panel-team" class="about-tab-panel" role="tabpanel" aria-labelledby="tab-team" tabindex="0" hidden>
+            <div><p class="eyebrow">EKİBİMİZ</p><h2>Farklı bakışlar.<br>Ortak bir fikir<span class="red">.</span></h2></div>
+            <div class="about-long-copy"><p>Stratejiyi yaratıcılıkla, teknolojiyi deneyimle buluşturuyoruz. Her markanın hikâyesini birlikte düşünüyor, şehrin içinde karşılık bulan fikirlere dönüştürüyoruz.</p><a class="about-text-link" href="iletisim.html">Tanışalım <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div id="panel-locations" class="about-tab-panel" role="tabpanel" aria-labelledby="tab-locations" tabindex="0" hidden>
+            <div><p class="eyebrow">LOKASYONLAR</p><h2>Hayatın aktığı<br>her noktada<span class="red">.</span></h2></div>
+            <div class="about-long-copy"><p>İstanbul’un caddeleri, metro yolculukları, meydanları ve gündelik buluşma noktaları. Lokasyona yalnızca haritadaki bir yer olarak bakmıyoruz; kimin, ne zaman, hangi hikâyeyle karşılaşacağını düşünüyoruz.</p><a class="about-text-link" href="iletisim.html">Doğru yeri birlikte bulalım <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div id="panel-media" class="about-tab-panel" role="tabpanel" aria-labelledby="tab-media" tabindex="0" hidden>
+            <div><p class="eyebrow">MECRALAR</p><h2>Fikrinize yer var<span class="red">.</span></h2></div>
+            <div class="about-long-copy"><p>Billboard. Megaboard. CLP / Raket. Digital OOH. LED ekranlar. Özel uygulamalar.</p><p>Doğru fikri, doğru yüzey ve doğru zamanlamayla buluşturuyoruz.</p><a class="about-text-link" href="./#calismalar">Çalışmaları keşfet <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div id="panel-projects" class="about-tab-panel" role="tabpanel" aria-labelledby="tab-projects" tabindex="0" hidden>
+            <div><p class="eyebrow">ÇALIŞMALARIMIZ</p><h2>Şehirde karşılaşalım<span class="red">.</span></h2></div>
+            <div class="about-long-copy"><a class="about-project-link" href="./#pepsi-title"><span>01 / PEPSI</span><span aria-hidden="true">↗</span></a><a class="about-project-link" href="./#flo-title"><span>02 / FLO</span><span aria-hidden="true">↗</span></a><a class="about-project-link" href="./#lg-title"><span>03 / LG</span><span aria-hidden="true">↗</span></a><a class="about-project-link" href="./#lcw-title"><span>04 / LC WAIKIKI</span><span aria-hidden="true">↗</span></a><a class="about-project-link" href="./#vodafone-title"><span>05 / VODAFONE</span><span aria-hidden="true">↗</span></a><a class="about-project-link" href="./#toyota-title"><span>06 / TOYOTA</span><span aria-hidden="true">↗</span></a></div>
+        </div>
+    </section>
+    <section class="about-outro" data-header-tone="dark"><p class="eyebrow">BİRLİKTE İZ BIRAKALIM.</p><a href="iletisim.html">Şehirde yerini al<span aria-hidden="true">↗</span></a></section>
+</main>
+
+<footer class="site-footer" data-header-tone="dark">
+    <div class="footer-top"><a class="brand" href="./#top" aria-label="Açıkhavada — başa dön">açıkhava<span class="brand-ending">da</span></a><nav aria-label="Alt menü"><a href="./#top">Anasayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="./#calismalar">Çalışmalarımız</a><a href="blog.html">Blog</a><a href="iletisim.html">İletişim</a></nav><div class="footer-social"><span>Instagram <small>Yakında</small></span><span>LinkedIn <small>Yakında</small></span></div></div>
+    <div class="footer-bottom"><span>© 2026 AÇIKHAVADA</span><span>HAYAT DIŞARIDA.</span><a href="./#top">BAŞA DÖN ↑</a></div>
+</footer>
+</body>
+</html>
