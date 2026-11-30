@@ -24,7 +24,7 @@ $benefits = [
                     </div>
                     <?php if ($variant === 'central'): ?>
                         <figure class="crm-benefit-screen">
-                            <img src="assets/images/crm-overview/campaign.png" width="1673" height="940"
+                            <img src="assets/images/crm-overview/campaign.webp" width="1673" height="940"
                                 alt="Açıkhavada CRM kampanya takvimi ve rezervasyon ekranı" loading="lazy" decoding="async">
                             <figcaption>Örnek arayüz</figcaption>
                         </figure>

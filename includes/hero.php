@@ -19,7 +19,7 @@ $ads = [
 ?>
 <section class="hero crm-hero" id="top" data-nav-section="top" aria-labelledby="hero-title">
     <div class="crm-hero-scene" role="group" aria-label="Dijital reklam ekranları">
-        <img class="crm-hero-city" src="assets/images/istanbul-hero.png" width="1536" height="1024" alt="" fetchpriority="high">
+        <img class="crm-hero-city" src="assets/images/istanbul-hero.webp" srcset="assets/images/istanbul-hero-1056.webp 1056w, assets/images/istanbul-hero.webp 1536w" sizes="max(100vw, 150svh)" width="1536" height="1024" alt="" fetchpriority="high">
         <?php foreach ($ads as $ad) renderDigitalAdScreen($ad); ?>
     </div>
 

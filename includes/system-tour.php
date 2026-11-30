@@ -1,8 +1,8 @@
 <?php
 $slides = [
-    ['reporting.png', 1672, 941, 'Raporlama ve analiz', 'Satışları, kampanyaları ve envanter doluluğunu tek ekranda takip edin.'],
-    ['campaign-analysis.png', 1635, 962, 'Kampanya performansı', 'Kampanya sonuçlarını karşılaştırın ve satış detaylarını inceleyin.'],
-    ['revenue-analysis.png', 1635, 962, 'Gelir ve dönem karşılaştırması', 'Gelirin reklam alanlarına göre dağılımını görün ve dönemler arasındaki değişimi karşılaştırın.'],
+    ['reporting.webp', 1672, 941, 'Raporlama ve analiz', 'Satışları, kampanyaları ve envanter doluluğunu tek ekranda takip edin.'],
+    ['campaign-analysis.webp', 1635, 962, 'Kampanya performansı', 'Kampanya sonuçlarını karşılaştırın ve satış detaylarını inceleyin.'],
+    ['revenue-analysis.webp', 1635, 962, 'Gelir ve dönem karşılaştırması', 'Gelirin reklam alanlarına göre dağılımını görün ve dönemler arasındaki değişimi karşılaştırın.'],
 ];
 ?>
 <section class="crm-system-tour crm-shell" id="sistem-nasil-calisir" data-nav-section="sistem-nasil-calisir" aria-labelledby="crm-system-tour-title">

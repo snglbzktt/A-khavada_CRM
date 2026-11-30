@@ -45,6 +45,7 @@
       if (!this.preloaded.has(url)) {
         const image = new Image();
         image.alt = '';
+        image.fetchPriority = 'low';
         image.src = url;
         this.preloaded.set(url, image.decode().then(() => image, () => null));
       }
@@ -67,7 +68,6 @@
         this.transition?.finish();
         return;
       }
-      this.images.forEach(url => this.preload(url));
       if (this.hovered) return;
 
       this.timer = setTimeout(() => {

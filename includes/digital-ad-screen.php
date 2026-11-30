@@ -17,7 +17,7 @@ function renderDigitalAdScreen(array $ad): void
         data-images="<?= htmlspecialchars(json_encode($images, JSON_UNESCAPED_SLASHES), ENT_QUOTES, 'UTF-8') ?>"
         data-interval="<?= $ad['interval'] ?>" data-initial-delay="<?= $ad['initialDelay'] ?>" style="<?= $style ?>">
         <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
-            <img src="<?= $images[0] ?>" alt="">
+            <img src="<?= $images[0] ?>" alt="" loading="lazy" decoding="async" fetchpriority="low">
         </span></span>
     </button>
     <?php
