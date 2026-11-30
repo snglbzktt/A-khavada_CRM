@@ -3,232 +3,623 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#111111">
-    <meta name="description" content="Markaları şehirlerin en görünür noktalarıyla buluşturan açıkhava medya çözümleri. Billboard, Digital OOH ve şehir medyası.">
-    <meta property="og:title" content="Açıkhavada — Şehrin görünen yüzü.">
-    <meta property="og:description" content="Doğru yer. Doğru zaman. Maksimum görünürlük.">
+    <meta name="theme-color" content="#FEF2DC">
+    <meta name="description" content="Açık hava reklamcılığının tüm iş süreçlerini yapay zekâ destekli tek bir platformdan yönetin.">
+    <meta property="og:title" content="Açıkhavada CRM | Açık hava reklamcılığı için CRM">
+    <meta property="og:description" content="Açık hava reklamcılığının tüm iş süreçlerini yapay zekâ destekli tek bir platformdan yönetin.">
     <meta property="og:type" content="website">
-    <title>Açıkhavada — Şehrin görünen yüzü.</title>
+    <title>Açıkhavada CRM | Açık hava reklamcılığı için CRM</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/crm.css">
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
     <script defer src="assets/js/main.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">İçeriğe geç</a>
-<header class="site-header" data-tone="dark">
-    <a class="brand" href="./#top" aria-label="Açıkhavada — ana sayfa">
-                    <span class="brand-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 380" fill="none">
-  <path fill="currentColor" d="M54 0 0 54v162l54 54V0Z"/>
-  <path fill="#404040" d="M54 0h264v54H54z"/>
-  <path fill="currentColor" d="m318 0 54 54v270l-54 54V0Z"/>
-  <path fill="#ed220d" d="M54 216h216l-54 54H54v-54Z"/>
-</svg>
-</span>
-                <span>açıkhava<span class="brand-ending">da</span><span class="brand-dot">®</span></span>
-    </a>
-    <a class="panel-home" href="./#top">ANA SAYFA</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Menüyü aç"><span></span><span></span></button>
-    <nav id="main-navigation" aria-label="Ana menü">
-        <a href="./#top">Anasayfa</a>
-        <a href="hakkimizda.html">Hakkımızda</a>
-        <a href="./#calismalar">Çalışmalarımız</a>
-        <a href="blog.html">Blog</a><a href="iletisim.html">İletişim<span aria-hidden="true"> ↗</span></a>
-        <div class="panel-channels"><span>SOSYAL</span><p>INSTAGRAM <small>Yakında</small></p><p>LINKEDIN <small>Yakında</small></p></div>
-        <span class="mobile-menu-note">Şehrin görünen yüzü.</span>
-    </nav>
+<header class="site-header">
+    <div class="crm-shell crm-header">
+        <a class="brand" href="./#top" aria-label="Açıkhavada CRM ana sayfa">
+            <span class="crm-brand-symbol" aria-hidden="true"></span>açıkhavada<span class="crm-brand-label">CRM</span>
+        </a>
+        <nav id="main-navigation" aria-label="Ana menü">
+                            <a href="./#top">Ana Sayfa</a>
+                            <a href="./#sistem-nasil-calisir">Ürün</a>
+                            <a href="./#satis-dongusu">Özellikler</a>
+                            <a href="./#kimler-icin">Çözümler</a>
+                            <a href="hakkimizda.html">Hakkımızda</a>
+                            <a href="blog.html">Blog</a>
+                            <a href="iletisim.html">İletişim</a>
+                    </nav>
+        <a class="crm-button crm-header-demo" href="./#demo-talebi">Demo Talep Et</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Menüyü aç"><span></span><span></span></button>
+    </div>
 </header>
 <main id="main">
-    <section class="hero" id="top" data-nav-section="top" data-header-tone="dark" aria-labelledby="hero-title">
-        <div class="hero-media">
-            <video autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-                                    <source src="assets/videos/hero.mp4" type="video/mp4">
-                            </video>
+    <section class="hero crm-hero" id="top" data-nav-section="top" aria-labelledby="hero-title">
+    <div class="crm-hero-scene" role="group" aria-label="Dijital reklam ekranları">
+        <img class="crm-hero-city" src="assets/images/istanbul-hero.png" width="1536" height="1024" alt="" fetchpriority="high">
+            <button type="button" id="AD-01" class="crm-hero-ad crm-hero-ad--tablet"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/natura-bakim.webp&quot;,&quot;assets/images/hero-ads/noire-parfum.webp&quot;,&quot;assets/images/hero-ads/dershane.webp&quot;,&quot;assets/images/hero-ads/mira-atelier.webp&quot;]"
+        data-interval="2400" data-initial-delay="100" style="--ad-x:43.33%;--ad-y:29%;--ad-width:6.04%;--ad-ratio:2 / 3;--ad-z:2;--ad-portrait-x:36.7%;--ad-portrait-y:28%;--ad-portrait-width:5.62%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/natura-bakim.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-02" class="crm-hero-ad"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/terrahome-seramik.webp&quot;,&quot;assets/images/hero-ads/lavina.webp&quot;,&quot;assets/images/hero-ads/naturale.webp&quot;,&quot;assets/images/hero-ads/torku-lezzet.webp&quot;]"
+        data-interval="3000" data-initial-delay="163" style="--ad-x:35.52%;--ad-y:47%;--ad-width:14.36%;--ad-ratio:16 / 9;--ad-z:4;--ad-portrait-x:35.52%;--ad-portrait-y:47%;--ad-portrait-width:13.36%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/terrahome-seramik.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-03" class="crm-hero-ad crm-hero-ad--tablet crm-hero-ad--mobile"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/doga-granola.webp&quot;,&quot;assets/images/hero-ads/sonora-audio.webp&quot;,&quot;assets/images/hero-ads/roast-root.webp&quot;,&quot;assets/images/hero-ads/pulse-ayakkabi.webp&quot;]"
+        data-interval="2550" data-initial-delay="226" style="--ad-x:32.83%;--ad-y:24%;--ad-width:7.64%;--ad-ratio:1 / 1;--ad-z:5;--ad-portrait-x:43.5%;--ad-portrait-y:29%;--ad-portrait-width:7.1%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/doga-granola.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-04" class="crm-hero-ad crm-hero-ad--tablet crm-hero-ad--mobile crm-hero-ad--hide-short"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/luna-moda.webp&quot;,&quot;assets/images/hero-ads/natura-bakim.webp&quot;,&quot;assets/images/hero-ads/galata-canta.webp&quot;,&quot;assets/images/hero-ads/mira-atelier.webp&quot;]"
+        data-interval="3300" data-initial-delay="289" style="--ad-x:23.58%;--ad-y:23%;--ad-width:6.84%;--ad-ratio:2 / 3;--ad-z:1;--ad-portrait-x:52.2%;--ad-portrait-y:22%;--ad-portrait-width:6.36%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/luna-moda.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-05" class="crm-hero-ad crm-hero-ad--tablet crm-hero-ad--mobile"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/aurel-motors.webp&quot;,&quot;assets/images/hero-ads/vantage-saat.webp&quot;,&quot;assets/images/hero-ads/kahve-duragi.webp&quot;,&quot;assets/images/hero-ads/mavi-rota.webp&quot;]"
+        data-interval="2350" data-initial-delay="352" style="--ad-x:23.2%;--ad-y:44%;--ad-width:11.51%;--ad-ratio:16 / 9;--ad-z:6;--ad-portrait-x:46%;--ad-portrait-y:43%;--ad-portrait-width:10.71%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/aurel-motors.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-06" class="crm-hero-ad crm-hero-ad--tablet"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/noire-parfum.webp&quot;,&quot;assets/images/hero-ads/mira-atelier.webp&quot;,&quot;assets/images/hero-ads/yatak.webp&quot;,&quot;assets/images/hero-ads/luna-moda.webp&quot;]"
+        data-interval="3500" data-initial-delay="415" style="--ad-x:13.47%;--ad-y:31%;--ad-width:6.95%;--ad-ratio:2 / 3;--ad-z:3;--ad-portrait-x:62.4%;--ad-portrait-y:30%;--ad-portrait-width:6.47%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/noire-parfum.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-07" class="crm-hero-ad crm-hero-ad--hide-short"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/mira-atelier.webp&quot;,&quot;assets/images/hero-ads/luna-moda.webp&quot;,&quot;assets/images/hero-ads/natura-bakim.webp&quot;,&quot;assets/images/hero-ads/kahve.webp&quot;]"
+        data-interval="2650" data-initial-delay="478" style="--ad-x:7.5%;--ad-y:22%;--ad-width:5.47%;--ad-ratio:2 / 3;--ad-z:0;--ad-portrait-x:7.5%;--ad-portrait-y:22%;--ad-portrait-width:5.09%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/mira-atelier.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-08" class="crm-hero-ad"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/naturepeak.webp&quot;,&quot;assets/images/hero-ads/mavi-rota.webp&quot;,&quot;assets/images/hero-ads/torku-lezzet.webp&quot;,&quot;assets/images/hero-ads/naturale.webp&quot;]"
+        data-interval="2900" data-initial-delay="541" style="--ad-x:7.73%;--ad-y:50%;--ad-width:14.14%;--ad-ratio:16 / 9;--ad-z:7;--ad-portrait-x:7.73%;--ad-portrait-y:50%;--ad-portrait-width:13.14%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/naturepeak.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-09" class="crm-hero-ad"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/sonora-audio.webp&quot;,&quot;assets/images/hero-ads/pulse-ayakkabi.webp&quot;,&quot;assets/images/hero-ads/doga-granola.webp&quot;,&quot;assets/images/hero-ads/roast-root.webp&quot;]"
+        data-interval="3150" data-initial-delay="604" style="--ad-x:7.04%;--ad-y:65%;--ad-width:9.01%;--ad-ratio:1 / 1;--ad-z:8;--ad-portrait-x:7.04%;--ad-portrait-y:65%;--ad-portrait-width:8.37%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/sonora-audio.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-10" class="crm-hero-ad"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/tas-firin.webp&quot;,&quot;assets/images/hero-ads/kahve-duragi.webp&quot;,&quot;assets/images/hero-ads/vitalia.webp&quot;,&quot;assets/images/hero-ads/terrahome-seramik.webp&quot;]"
+        data-interval="2750" data-initial-delay="667" style="--ad-x:24.31%;--ad-y:67%;--ad-width:20.98%;--ad-ratio:16 / 9;--ad-z:9;--ad-portrait-x:24.31%;--ad-portrait-y:67%;--ad-portrait-width:19.5%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/tas-firin.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-11" class="crm-hero-ad crm-hero-ad--hide-short"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/roast-root.webp&quot;,&quot;assets/images/hero-ads/doga-granola.webp&quot;,&quot;assets/images/hero-ads/pulse-ayakkabi.webp&quot;,&quot;assets/images/hero-ads/sonora-audio.webp&quot;]"
+        data-interval="2850" data-initial-delay="745" style="--ad-x:49.8%;--ad-y:24%;--ad-width:4.6%;--ad-ratio:1 / 1;--ad-z:10;--ad-portrait-x:49.8%;--ad-portrait-y:24%;--ad-portrait-width:4.6%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/roast-root.webp" alt="">
+        </span></span>
+    </button>
+        <button type="button" id="AD-12" class="crm-hero-ad"
+        aria-label="Bu ekrandaki reklamı değiştir"
+        data-images="[&quot;assets/images/hero-ads/vitalia.webp&quot;,&quot;assets/images/hero-ads/lavina.webp&quot;,&quot;assets/images/hero-ads/vantage-saat.webp&quot;,&quot;assets/images/hero-ads/kahve-duragi.webp&quot;]"
+        data-interval="2450" data-initial-delay="810" style="--ad-x:46.35%;--ad-y:66.5%;--ad-width:8.5%;--ad-ratio:16 / 9;--ad-z:11;--ad-portrait-x:46.35%;--ad-portrait-y:66.5%;--ad-portrait-width:8.5%">
+        <span class="crm-hero-ad-face"><span class="crm-hero-ad-display">
+            <img src="assets/images/hero-ads/vitalia.webp" alt="">
+        </span></span>
+    </button>
         </div>
-        <div class="hero-kicker"><span class="status-dot"></span> AÇIKHAVA. GERÇEK ETKİ.</div>
-        <div class="hero-bottom">
-            <h1 id="hero-title"><span class="text-mask"><span>Şehrin</span></span><span class="text-mask"><span>Görünen Yüzü<span class="red">.</span></span></span></h1>
-            <a class="scroll-link" href="hakkimizda.html"><span>KEŞFET</span><span class="long-arrow" aria-hidden="true">↓</span></a>
+
+
+    <div class="crm-hero-inner crm-shell">
+        <div class="crm-hero-copy">
+            <p class="hero-kicker crm-kicker">AÇIK HAVA REKLAMCILIĞI İÇİN CRM</p>
+            <h1 id="hero-title">
+                <span class="text-mask"><span>BİR ŞEHİR,</span></span>
+                <span class="text-mask crm-hero-outline"><span>BİNLERCE REKLAM,</span></span>
+                <span class="text-mask"><span>TEK SİSTEM.</span></span>
+            </h1>
+            <p class="crm-hero-description">Açıkhava reklamcılığının tüm iş süreçlerini yapay zekâ destekli tek bir platformdan yönetin.</p>
+            <div class="crm-hero-actions">
+                <a class="crm-button" href="#demo-talebi">Demo Talep Et</a>
+                <a class="crm-text-link" href="#sistem-nasil-calisir">Ürünü Keşfet</a>
+            </div>
         </div>
-        <button class="motion-toggle" type="button" aria-pressed="false" hidden>Hareketi durdur <span aria-hidden="true">Ⅱ</span></button>
-    </section>
+    </div>
+</section>
 
-<section class="intro section-pad" id="intro" data-nav-section="top" data-header-tone="light">
-        <h2 class="display reveal">Şehri<br>markalarla<br>buluşturuyoruz<span class="red">.</span></h2>
-        <div class="intro-meta reveal"><p class="eyebrow">AÇIKHAVADA</p><div><p class="body-large">Markaları şehirlerin en görünür noktalarıyla buluşturan, yüksek etkili açıkhava medya çözümleri üretiyoruz.</p><p class="muted">Hayatın aktığı yerde. Her gün, yeniden.</p></div></div>
-    </section>
+<script defer src="assets/js/digital-ad-screen.js"></script>
 
-    <figure class="full-media media-reveal" data-header-tone="light">
-        <video class="cityscape-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/istanbul-cityscape-poster.jpg" width="1280" height="720" aria-label="İstanbul ve açıkhava medyası filmi">
-            <source src="assets/videos/istanbul-cityscape.mp4" type="video/mp4">
-            Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/istanbul-cityscape.mp4">Videoyu açın.</a>
-        </video>
-        <figcaption><span>ŞEHİR BİR İLETİŞİM ALANI.</span><span>HER YERDE BİR OLASILIK.</span></figcaption>
-    </figure>
+    <section class="crm-system-tour crm-shell" id="sistem-nasil-calisir" data-nav-section="sistem-nasil-calisir" aria-labelledby="crm-system-tour-title">
+    <p class="crm-kicker">Sistem Nasıl Çalışır?</p>
+    <h2 id="crm-system-tour-title">Açıkhava reklamcılığında yönetimin yeni standardı.</h2>
 
-    <section class="channels section-pad" id="calismalar" data-nav-section="calismalar" data-header-tone="light" aria-labelledby="channels-title">
-        <div class="section-heading reveal"><p class="eyebrow">03 / ÇALIŞMALARIMIZ</p><span class="eyebrow">ŞEHRİN İÇİNDE. HAYATIN AKIŞINDA.</span></div>
-        <h2 class="display reveal" id="channels-title">Şehrin<br>her noktasında.</h2>
+    <div class="crm-system-slider">
+        <button class="crm-system-arrow" type="button" data-step="-1" aria-label="Önceki ekran" aria-controls="crm-system-slides" aria-disabled="true">
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M26 16H6m8-8-8 8 8 8"/></svg>
+        </button>
 
-        <article class="pepsi-project" aria-labelledby="pepsi-title">
-            <div class="pepsi-video media-reveal">
-                <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/pepsi-poster.jpg" aria-label="Pepsi açıkhava reklam filmi">
-                    <source src="assets/videos/pepsi-billboard.mp4" type="video/mp4">
-                    Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/pepsi-billboard.mp4">Videoyu açın.</a>
-                </video>
-            </div>
-            <div class="pepsi-copy reveal">
-                <p class="eyebrow">PEPSI / AÇIKHAVA</p>
-                <h3 id="pepsi-title">Şehrin ritmine<br>Pepsi enerjisi.</h3>
-                <p>Pepsi’nin ikonik mavisi, şehrin hareketiyle buluşuyor. Işık, hareket ve ferahlık hissini bir araya getiren bu açıkhava filmi, markanın enerjisini sokağa taşıyor.</p>
-                <span class="eyebrow">BILLBOARD · REKLAM FİLMİ</span>
-            </div>
-        </article>
-
-        <article class="pepsi-project flo-project" aria-labelledby="flo-title">
-            <div class="pepsi-copy reveal">
-                <p class="eyebrow">FLO / AÇIKHAVA</p>
-                <h3 id="flo-title">Şehrin her adımında<br>FLO.</h3>
-                <p>FLO’nun enerjisi, şehrin akışına eşlik ediyor. İstanbul silueti ve hareketli yollarla buluşan bu billboard filmi, günlük yaşamın içindeki her adımı markanın dünyasına taşıyor.</p>
-                <span class="eyebrow">BILLBOARD · REKLAM FİLMİ</span>
-            </div>
-            <div class="pepsi-video media-reveal">
-                <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/flo-poster.jpg" aria-label="FLO açıkhava reklam filmi">
-                    <source src="assets/videos/flo-billboard.mp4" type="video/mp4">
-                    Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/flo-billboard.mp4">Videoyu açın.</a>
-                </video>
-            </div>
-        </article>
-
-        <article class="pepsi-project lg-project" aria-labelledby="lg-title">
-            <div class="pepsi-video media-reveal">
-                <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/lg-poster.jpg" aria-label="LG açıkhava reklam filmi">
-                    <source src="assets/videos/lg-billboard.mp4" type="video/mp4">
-                    Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/lg-billboard.mp4">Videoyu açın.</a>
-                </video>
-            </div>
-            <div class="pepsi-copy reveal">
-                <p class="eyebrow">LG / AÇIKHAVA</p>
-                <h3 id="lg-title">İstanbul’a daha<br>parlak bir bakış.</h3>
-                <p>LG’nin ekran dünyası, İstanbul’un gün batımıyla buluşuyor. Galata silueti ve şehrin hareketiyle bütünleşen bu açıkhava filmi, ışığı ve renkleri büyük ölçekli bir billboard deneyimine taşıyor.</p>
-                <span class="eyebrow">BILLBOARD · REKLAM FİLMİ</span>
-            </div>
-        </article>
-
-        <article class="pepsi-project lcw-project" aria-labelledby="lcw-title">
-            <div class="pepsi-copy reveal">
-                <p class="eyebrow">LC WAIKIKI / AÇIKHAVA</p>
-                <h3 id="lcw-title">Hayatın her anında,<br>şehrin içinde.</h3>
-                <p>LC Waikiki’nin günlük yaşamdan ilham alan dünyası, İstanbul’un sokaklarıyla buluşuyor. Tarihi siluet boyunca uzanan açıkhava yüzeyleri, stilin ve şehrin hareketini aynı hikâyede bir araya getiriyor.</p>
-                <span class="eyebrow">BILLBOARD · REKLAM FİLMİ</span>
-            </div>
-            <div class="pepsi-video media-reveal">
-                <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/lc-waikiki-poster.jpg" aria-label="LC Waikiki açıkhava reklam filmi">
-                    <source src="assets/videos/lc-waikiki-billboard.mp4" type="video/mp4">
-                    Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/lc-waikiki-billboard.mp4">Videoyu açın.</a>
-                </video>
-            </div>
-        </article>
-
-        <article class="pepsi-project vodafone-project" aria-labelledby="vodafone-title">
-            <div class="pepsi-video media-reveal">
-                <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/vodafone-poster.jpg" aria-label="Vodafone açıkhava reklam filmi">
-                    <source src="assets/videos/vodafone-billboard.mp4" type="video/mp4">
-                    Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/vodafone-billboard.mp4">Videoyu açın.</a>
-                </video>
-            </div>
-            <div class="pepsi-copy reveal">
-                <p class="eyebrow">VODAFONE / AÇIKHAVA</p>
-                <h3 id="vodafone-title">Şehrin akışında,<br>hayatla bağlantıda.</h3>
-                <p>Vodafone’un kırmızısı, İstanbul’un günlük yolculuklarına eşlik ediyor. İstasyonun hareketi ve şehir manzarasıyla buluşan ışıklı reklam panosu, markanın bağlantı dünyasını hayatın aktığı yere taşıyor.</p>
-                <span class="eyebrow">METRO · IŞIKLI PANO · REKLAM FİLMİ</span>
-            </div>
-        </article>
-
-        <article class="pepsi-project toyota-project" aria-labelledby="toyota-title">
-            <div class="pepsi-copy reveal">
-                <p class="eyebrow">TOYOTA / AÇIKHAVA</p>
-                <h3 id="toyota-title">Şehirle birlikte,<br>daima ileri.</h3>
-                <p>Toyota’nın hareket dünyası, İstanbul’un akşam ritmiyle buluşuyor. Şehrin siluetine eşlik eden büyük ölçekli reklam yüzeyi, otomobilin güçlü duruşunu ışık ve hareketle bir araya getiriyor.</p>
-                <span class="eyebrow">BILLBOARD · REKLAM FİLMİ</span>
-            </div>
-            <div class="pepsi-video media-reveal">
-                <video autoplay muted loop playsinline preload="metadata" poster="assets/videos/toyota-poster.jpg" aria-label="Toyota açıkhava reklam filmi">
-                    <source src="assets/videos/toyota-billboard.mp4" type="video/mp4">
-                    Tarayıcınız video oynatmayı desteklemiyor. <a href="assets/videos/toyota-billboard.mp4">Videoyu açın.</a>
-                </video>
-            </div>
-        </article>
-
-    </section>
-
-    <section class="statement" data-header-tone="red" aria-labelledby="statement-title">
-        <p class="eyebrow">BİZİM ALANIMIZ, HAYATIN İÇİ.</p>
-        <h2 id="statement-title"><span>SOKAK.</span><span>HAREKET.</span><span>GÖRÜNÜRLÜK.</span></h2>
-        <div class="statement-bottom"><span>AÇIKHAVADA</span><span aria-hidden="true">↗</span><span>ETKİSİ BÜYÜK.</span></div>
-    </section>
-
-<section class="marquee brand-marquee" id="markalar" data-header-tone="dark" aria-label="Markalar">
-        <button class="brand-marquee-toggle" type="button" aria-pressed="false" aria-label="Logo akışını durdur">Durdur <span aria-hidden="true">Ⅱ</span></button>
-        <div class="marquee-track">
-            <ul class="brand-marquee-group">
-                <li class="brand-marquee-item brand-flo"><img class="brand-logo" src="assets/images/brands/flo.svg" alt="FLO" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-lcw"><img class="brand-logo brand-logo--light" src="assets/images/brands/lcw.svg" alt="LC Waikiki" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-enpara"><img class="brand-logo" src="assets/images/brands/enpara-display.svg" alt="Enpara.com" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-pepsi"><img class="brand-logo brand-logo--compact" src="assets/images/brands/pepsi.svg" alt="Pepsi" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-loreal"><img class="brand-logo brand-logo--light" src="assets/images/brands/loreal.svg" alt="L’Oréal" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-bilfen"><img class="brand-logo brand-logo--compact" src="assets/images/brands/bilfen.png" alt="Bilfen" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-turkcell"><img class="brand-logo brand-logo--compact" src="assets/images/brands/turkcell-display.svg" alt="Turkcell" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-vodafone"><img class="brand-logo" src="assets/images/brands/vodafone.svg" alt="Vodafone" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-ikea"><img class="brand-logo" src="assets/images/brands/ikea.svg" alt="IKEA" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-colins"><img class="brand-logo brand-logo--light" src="assets/images/brands/colins-display.svg" alt="Colin’s" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-lg"><img class="brand-logo brand-logo--light" src="assets/images/brands/lg.svg" alt="LG" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-finish"><img class="brand-logo" src="assets/images/brands/finish-display.svg" alt="Finish" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-toyota"><img class="brand-logo" src="assets/images/brands/toyota.svg" alt="Toyota" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-got"><img class="brand-logo" src="assets/images/brands/got-display.svg" alt="HBO / Game of Thrones" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-acibadem"><img class="brand-logo" src="assets/images/brands/acibadem.png" alt="Acıbadem" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-snickers"><img class="brand-logo" src="assets/images/brands/snickers.svg" alt="Snickers" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-lays"><img class="brand-logo brand-logo--compact" src="assets/images/brands/lays.png" alt="Lay’s" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-ariel"><img class="brand-logo brand-logo--compact" src="assets/images/brands/ariel-display.svg" alt="Ariel" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-mercedes"><img class="brand-logo brand-logo--light brand-logo--compact" src="assets/images/brands/mercedes.svg" alt="Mercedes-Benz" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-sarar"><img class="brand-logo brand-logo--light brand-logo--compact" src="assets/images/brands/sarar-display.svg" alt="Sarar" width="180" height="80" decoding="async"></li>
-            </ul>
-            <ul class="brand-marquee-group" aria-hidden="true">
-                <li class="brand-marquee-item brand-flo"><img class="brand-logo" src="assets/images/brands/flo.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-lcw"><img class="brand-logo brand-logo--light" src="assets/images/brands/lcw.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-enpara"><img class="brand-logo" src="assets/images/brands/enpara-display.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-pepsi"><img class="brand-logo brand-logo--compact" src="assets/images/brands/pepsi.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-loreal"><img class="brand-logo brand-logo--light" src="assets/images/brands/loreal.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-bilfen"><img class="brand-logo brand-logo--compact" src="assets/images/brands/bilfen.png" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-turkcell"><img class="brand-logo brand-logo--compact" src="assets/images/brands/turkcell-display.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-vodafone"><img class="brand-logo" src="assets/images/brands/vodafone.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-ikea"><img class="brand-logo" src="assets/images/brands/ikea.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-colins"><img class="brand-logo brand-logo--light" src="assets/images/brands/colins-display.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-lg"><img class="brand-logo brand-logo--light" src="assets/images/brands/lg.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-finish"><img class="brand-logo" src="assets/images/brands/finish-display.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-toyota"><img class="brand-logo" src="assets/images/brands/toyota.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-got"><img class="brand-logo" src="assets/images/brands/got-display.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-acibadem"><img class="brand-logo" src="assets/images/brands/acibadem.png" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-snickers"><img class="brand-logo" src="assets/images/brands/snickers.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-lays"><img class="brand-logo brand-logo--compact" src="assets/images/brands/lays.png" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-ariel"><img class="brand-logo brand-logo--compact" src="assets/images/brands/ariel-display.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-mercedes"><img class="brand-logo brand-logo--light brand-logo--compact" src="assets/images/brands/mercedes.svg" alt="" width="180" height="80" decoding="async"></li>
-                <li class="brand-marquee-item brand-sarar"><img class="brand-logo brand-logo--light brand-logo--compact" src="assets/images/brands/sarar-display.svg" alt="" width="180" height="80" decoding="async"></li>
-            </ul>
+        <div class="crm-system-viewport">
+            <div class="crm-system-track" id="crm-system-slides">
+                                    <figure class="crm-system-slide">
+                        <div class="crm-system-media">
+                            <img src="assets/images/crm-system/reporting.png" width="1672" height="941" alt="Raporlama ve analiz örnek ekranı" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption>
+                            <h3>Raporlama ve analiz</h3>
+                            <p>Satışları, kampanyaları ve envanter doluluğunu tek ekranda takip edin.</p>
+                        </figcaption>
+                    </figure>
+                                    <figure class="crm-system-slide" inert aria-hidden="true">
+                        <div class="crm-system-media">
+                            <img src="assets/images/crm-system/campaign-analysis.png" width="1635" height="962" alt="Kampanya performansı örnek ekranı" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption>
+                            <h3>Kampanya performansı</h3>
+                            <p>Kampanya sonuçlarını karşılaştırın ve satış detaylarını inceleyin.</p>
+                        </figcaption>
+                    </figure>
+                                    <figure class="crm-system-slide" inert aria-hidden="true">
+                        <div class="crm-system-media">
+                            <img src="assets/images/crm-system/revenue-analysis.png" width="1635" height="962" alt="Gelir ve dönem karşılaştırması örnek ekranı" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption>
+                            <h3>Gelir ve dönem karşılaştırması</h3>
+                            <p>Gelirin reklam alanlarına göre dağılımını görün ve dönemler arasındaki değişimi karşılaştırın.</p>
+                        </figcaption>
+                    </figure>
+                            </div>
         </div>
-    </section>
 
-<section class="contact section-pad" id="iletisim" data-nav-section="iletisim" data-header-tone="light">
-        <div class="section-heading"><p class="eyebrow">04 / İLETİŞİM</p><span aria-hidden="true">↙</span></div>
-        <h2 class="display reveal"><span class="contact-parallax-line">BİRLİKTE</span> <span class="contact-parallax-line red">GÖRÜNÜR</span> <span class="contact-parallax-line">OLALIM.</span></h2>
-        <a class="email-link" href="mailto:iletisim@acikhavada.com">iletisim@acikhavada.com <span aria-hidden="true">↗</span></a>
-        <a class="contact-home-link" href="iletisim.html">İletişim sayfasına git <span aria-hidden="true">↗</span></a>
-        <div class="contact-meta"><div><p class="eyebrow">TELEFON</p><p><a href="tel:05444520571">0544 452 05 71</a></p></div><div><p class="eyebrow">ADRES</p><p>İ.Ü. Entertech Teknokent<br>Sarıgül Sok. No:35/3/24<br>Avcılar / İstanbul</p></div><div><p class="eyebrow">SOSYAL</p><p>Instagram / LinkedIn <span class="muted">— yakında</span></p></div></div>
-    </section>
+        <button class="crm-system-arrow" type="button" data-step="1" aria-label="Sonraki ekran" aria-controls="crm-system-slides">
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M6 16h20m-8-8 8 8-8 8"/></svg>
+        </button>
+        <span class="crm-system-status" role="status" aria-atomic="true"></span>
+    </div>
+</section>
+<script defer src="assets/js/system-tour.js"></script>
+
+    <section class="crm-overview" id="crm-nedir" aria-labelledby="crm-sales-title">
+    <div class="crm-sales-cycle" id="satis-dongusu" data-nav-section="satis-dongusu">
+    <div class="crm-shell">
+        <h2 id="crm-sales-title">Tam Satış Döngüsü Yönetimi</h2>
+        <p>İlk müşteri temasından son rapora kadar tüm süreçler tek sistemde.</p>
+        <ol class="crm-sales-steps" aria-labelledby="crm-sales-title">
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Reklam Envanteri" aria-describedby="crm-sales-detail-0">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M3 4h18v12H3z M8 21h8m-4-5v5"/></svg>
+                                <strong>Reklam Envanteri</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-0">Reklam alanlarını konum, mecra tipi ve müsaitlik durumuna göre karşılaştırın. Satışa uygun alanları seçip teklif hazırlığına aktarın.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Müşteri Yönetimi" aria-describedby="crm-sales-detail-1">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M22 21v-2a4 4 0 0 0-3-4 M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M17 3a4 4 0 0 1 0 8"/></svg>
+                                <strong>Müşteri Yönetimi</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-1">Müşterinin ihtiyaçlarını, görüşme geçmişini ve taleplerini tek kayıtta tutun. Her görüşmeden sonra sonraki adımı planlayın.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Satış Yönetimi" aria-describedby="crm-sales-detail-2">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M3 19h18 M5 15l5-5 4 3 6-8 M15 5h5v5"/></svg>
+                                <strong>Satış Yönetimi</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-2">Satış fırsatlarını aşamalarına göre izleyin. Öncelikli fırsatları belirleyip görüşmeden anlaşmaya kadar ilerlemeyi takip edin.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Teklif Yönetimi" aria-describedby="crm-sales-detail-3">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M6 3h8l4 4v14H6z M14 3v5h4 M9 12h6m-6 4h6"/></svg>
+                                <strong>Teklif Yönetimi</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-3">Reklam alanlarını, yayın tarihlerini ve fiyatları bir araya getirerek müşteriye özel teklif hazırlayın. Teklifin durumunu takip edin.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Rezervasyon" aria-describedby="crm-sales-detail-4">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 6h16v14H4z M8 3v6m8-6v6M4 10h16 M9 15l2 2 4-4"/></svg>
+                                <strong>Rezervasyon</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-4">Seçilen reklam alanlarının tarih bazında müsaitliğini kontrol edin. Uygun alanları kampanya takviminde rezerve edin.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Kampanya Yönetimi" aria-describedby="crm-sales-detail-5">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M3 9v6h5l10 4V5L8 9H3z M8 15l2 5 m11-9h2m-2 4h2"/></svg>
+                                <strong>Kampanya Yönetimi</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-5">Kampanyanın hangi alanlarda, hangi tarihlerde yayınlanacağını planlayın. Hazırlık ve yayın takvimini tek yerden takip edin.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Operasyon Yönetimi" aria-describedby="crm-sales-detail-6">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5H5v16h14V5h-3 M9 3h6v5H9z M8 13l2 2 4-4m-6 7h8"/></svg>
+                                <strong>Operasyon Yönetimi</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-6">Reklamın kurulumu, yayın başlangıcı ve saha görevlerini izleyin. Tamamlanan işleri ve bekleyen görevleri birlikte görün.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Performans Takibi" aria-describedby="crm-sales-detail-7">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M3 3v18h18 M7 16v-3m5 3V8m5 8V5"/></svg>
+                                <strong>Performans Takibi</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-7">Kampanya hedeflerini gerçekleşen sonuçlarla karşılaştırın. Hangi reklam alanlarının daha iyi performans verdiğini inceleyin.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                            <li>
+                    <button class="crm-sales-card" type="button" aria-pressed="false" aria-label="Raporlama ve Analiz" aria-describedby="crm-sales-detail-8">
+                        <span class="crm-sales-card-inner">
+                            <span class="crm-sales-face crm-sales-front" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M11 3a9 9 0 1 0 10 10H11z M14 3v7h7a8 8 0 0 0-7-7z"/></svg>
+                                <strong>Raporlama ve Analiz</strong>
+                            </span>
+                            <span class="crm-sales-face crm-sales-back">
+                                <span id="crm-sales-detail-8">Satış ve kampanya sonuçlarını dönem, müşteri veya mecra bazında analiz edin. Sonraki planlamada kullanmak için sonuçları raporlayın.</span>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+                    </ol>
+    </div>
+</div>
+<script defer src="assets/js/sales-cycle.js"></script>
+</section>
+
+    <section class="crm-audience" id="kimler-icin" data-nav-section="kimler-icin" aria-labelledby="crm-audience-title">
+    <div class="crm-shell">
+        <div class="crm-audience-heading">
+            <p class="crm-kicker">KİMLER İÇİN?</p>
+            <h2 id="crm-audience-title">Açıkhavanın her paydaşı için <span>tek platform.</span></h2>
+            <p>İşletmenizin ihtiyaçlarına uygun, açıkhava reklamcılığına özel yönetim çözümleri.</p>
+        </div>
+        <div class="crm-audience-grid">
+                            <article class="crm-audience-item">
+                    <div class="crm-audience-photo">
+                        <img src="assets/images/crm-audience/agencies-480.webp"
+                            srcset="assets/images/crm-audience/agencies-480.webp 480w, assets/images/crm-audience/agencies-960.webp 960w"
+                            sizes="(max-width: 640px) 92vw, 30vw"
+                            width="960" height="1280" alt="Ofiste reklam tasarımları üzerinde çalışan ekip" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Reklam Ajansları</h3>
+                    <p>Müşterilerinizi, tekliflerinizi ve reklam kampanyalarınızı tek platformdan yönetin.</p>
+                </article>
+                            <article class="crm-audience-item">
+                    <div class="crm-audience-photo">
+                        <img src="assets/images/crm-audience/media-owners-480.webp"
+                            srcset="assets/images/crm-audience/media-owners-480.webp 480w, assets/images/crm-audience/media-owners-960.webp 960w"
+                            sizes="(max-width: 640px) 92vw, 30vw"
+                            width="960" height="1280" alt="Şehirdeki billboardlar ve dijital reklam ekranları" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Medya Sahipleri</h3>
+                    <p>Reklam envanterinizi, müsaitlik durumlarını, rezervasyonlarınızı ve satışlarınızı yönetin.</p>
+                </article>
+                            <article class="crm-audience-item">
+                    <div class="crm-audience-photo">
+                        <img src="assets/images/crm-audience/media-planners-480.webp"
+                            srcset="assets/images/crm-audience/media-planners-480.webp 480w, assets/images/crm-audience/media-planners-960.webp 960w"
+                            sizes="(max-width: 640px) 92vw, 30vw"
+                            width="960" height="1280" alt="Dijital şehir haritasında reklam alanlarını inceleyen ekip" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Medya Planlama Firmaları</h3>
+                    <p>Doğru reklam alanlarını seçin, kampanyalarınızı planlayın ve sonuçlarını değerlendirin.</p>
+                </article>
+                    </div>
+    </div>
+</section>
+
+    <section class="crm-ai" id="yapay-zeka" aria-labelledby="crm-ai-title">
+    <div class="crm-ai-copy">
+        <div class="crm-ai-intro">
+            <p class="crm-kicker">YAPAY ZEKÂ DESTEKLİ YÖNETİM</p>
+            <h2 id="crm-ai-title">Şehrin verisini, <span>işinizin gücüne dönüştürün.</span></h2>
+            <p>Yapay zekâ destekli analizlerle açıkhava reklamcılığında verilerinizi anlamlandırın, yeni fırsatları keşfedin ve daha bilinçli kararlar alın.</p>
+        </div>
+        <ul class="crm-ai-features">
+                            <li style="--ai-step:0">
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 22s6-5 6-11a6 6 0 1 0-12 0c0 6 6 11 6 11z M14 11a2 2 0 1 1-4 0 2 2 0 0 1 4 0z"/></svg>
+                    <div><h3>Akıllı Reklam Alanı Önerileri</h3><p>Kampanya ihtiyaçlarına uygun reklam alanlarının belirlenmesini destekleyin.</p></div>
+                </li>
+                            <li style="--ai-step:1">
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 19h18 M5 15l5-5 4 3 6-8 M15 5h5v5"/></svg>
+                    <div><h3>Satış Fırsatlarının Analizi</h3><p>Satış verilerini değerlendirerek yeni fırsatları keşfedin.</p></div>
+                </li>
+                            <li style="--ai-step:2">
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 3v18h18 M7 16v-3m5 3V8m5 8V5"/></svg>
+                    <div><h3>Kampanya Performans Analizi</h3><p>Kampanya sonuçlarını analiz ederek performansınızı değerlendirin.</p></div>
+                </li>
+                            <li style="--ai-step:3">
+                    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-4 8-8 10-4-2-8-5-8-10V7z M8 12l3 3 5-6"/></svg>
+                    <div><h3>Veri Odaklı Karar Desteği</h3><p>İş süreçlerinizde veriye dayalı kararlar alın.</p></div>
+                </li>
+                    </ul>
+    </div>
+    <div class="crm-ai-media">
+        <img src="assets/images/crm-ai/istanbul-ai.webp"
+            srcset="assets/images/crm-ai/istanbul-ai-mobile.webp 960w, assets/images/crm-ai/istanbul-ai.webp 1828w"
+            sizes="(max-width: 850px) 100vw, 60vw"
+            width="1828" height="860" alt="İstanbul gece manzarasında turuncu Açıkhavada CRM ve yapay zekâ reklam ekranları"
+            loading="lazy" decoding="async">
+    </div>
+</section>
+<script defer src="assets/js/ai-management.js"></script>
+
+    <section class="crm-benefits" id="neden-crm" aria-labelledby="crm-benefits-title">
+    <div class="crm-shell">
+        <div class="crm-benefits-heading">
+            <p class="crm-kicker">NEDEN AÇIKHAVADA CRM?</p>
+            <h2 id="crm-benefits-title">Daha az karmaşa. <span>Daha fazla kontrol.</span></h2>
+            <p>Açıkhava reklamcılığının tüm süreçlerini tek platformda birleştirerek işinizi daha verimli, düzenli ve kontrollü yönetin.</p>
+        </div>
+        <div class="crm-benefits-grid">
+                            <article class="crm-benefit crm-benefit--central" style="--benefit-order:0">
+                    <div class="crm-benefit-copy">
+                        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M3 4h18v12H3z M12 16v4m-4 0h8 M7 8h10m-10 4h6"/></svg>
+                        <h3>Tüm süreçler tek merkezde</h3>
+                        <p>Dağınık dosyalar ve farklı sistemler yerine bütün iş süreçlerinizi tek platformdan yönetin.</p>
+                    </div>
+                                            <figure class="crm-benefit-screen">
+                            <img src="assets/images/crm-overview/campaign.png" width="1673" height="940"
+                                alt="Açıkhavada CRM kampanya takvimi ve rezervasyon ekranı" loading="lazy" decoding="async">
+                            <figcaption>Örnek arayüz</figcaption>
+                        </figure>
+                                    </article>
+                            <article class="crm-benefit crm-benefit--time" style="--benefit-order:1">
+                    <div class="crm-benefit-copy">
+                        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z M12 6v6l4 2"/></svg>
+                        <h3>Zaman kazanın</h3>
+                        <p>Tekrarlayan işlemleri azaltın, iş süreçlerinizi hızlandırın ve zamanınızı daha verimli kullanın.</p>
+                    </div>
+                                    </article>
+                            <article class="crm-benefit crm-benefit--sales" style="--benefit-order:2">
+                    <div class="crm-benefit-copy">
+                        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M3 19h18 M5 15l5-5 4 3 6-8 M15 5h5v5"/></svg>
+                        <h3>Satış verimliliği</h3>
+                        <p>Satış fırsatlarınızı daha etkin yönetin ve satış süreçlerinizi kolaylaştırın.</p>
+                    </div>
+                                    </article>
+                            <article class="crm-benefit crm-benefit--team" style="--benefit-order:3">
+                    <div class="crm-benefit-copy">
+                        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M22 21v-2a4 4 0 0 0-3-4 M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M17 3a4 4 0 0 1 0 8"/></svg>
+                        <h3>Güçlü ekip iletişimi</h3>
+                        <p>Ekipleriniz arasındaki bilgi akışını güçlendirin ve koordinasyonu artırın.</p>
+                    </div>
+                                    </article>
+                            <article class="crm-benefit crm-benefit--visibility" style="--benefit-order:4">
+                    <div class="crm-benefit-copy">
+                        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg>
+                        <h3>Tam görünürlük</h3>
+                        <p>İş süreçlerinizi bütüncül olarak takip edin ve ihtiyaç duyduğunuz bilgilere kolayca ulaşın.</p>
+                    </div>
+                                    </article>
+                    </div>
+    </div>
+</section>
+<script defer src="assets/js/benefits.js"></script>
+
+    <section class="crm-faq" id="sss" aria-labelledby="crm-faq-title">
+    <div class="crm-shell crm-faq-layout">
+        <div class="crm-faq-copy">
+            <p class="crm-kicker">SIKÇA SORULAN SORULAR</p>
+            <h2 id="crm-faq-title">Aklınıza takılan <span>her şey.</span></h2>
+            <p>Açıkhavada CRM hakkında merak ettiğiniz soruların yanıtlarını keşfedin.</p>
+            <svg class="crm-faq-illustration" viewBox="0 0 200 164" width="200" height="164" aria-hidden="true">
+                <circle cx="95" cy="80" r="69" class="crm-faq-orbit"/>
+                <circle cx="95" cy="80" r="56" class="crm-faq-orbit"/>
+                <path d="M51 43h89a13 13 0 0 1 13 13v37a13 13 0 0 1-13 13h-26l-22 18v-18H51a13 13 0 0 1-13-13V56a13 13 0 0 1 13-13Z"/>
+                <path d="M84 65a12 12 0 1 1 20 9c-5 4-8 5-8 10m0 9h.01"/>
+            </svg>
+        </div>
+        <div class="crm-faq-accordion">
+                            <div class="crm-faq-item">
+                    <h3>
+                        <button type="button" id="crm-faq-question-0" aria-controls="crm-faq-answer-0" aria-expanded="true">
+                            <span>Açıkhavada CRM nedir?</span><span class="crm-faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="crm-faq-answer" id="crm-faq-answer-0" role="region" aria-labelledby="crm-faq-question-0">
+                        <div><p>Açıkhavada CRM, açıkhava reklamcılığı sektörüne özel geliştirilen ve müşteri, reklam envanteri, satış, teklif, kampanya ve operasyon süreçlerini tek platformda birleştiren bir yönetim sistemidir.</p></div>
+                    </div>
+                </div>
+                            <div class="crm-faq-item">
+                    <h3>
+                        <button type="button" id="crm-faq-question-1" aria-controls="crm-faq-answer-1" aria-expanded="false">
+                            <span>Açıkhavada CRM kimler için uygundur?</span><span class="crm-faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="crm-faq-answer" id="crm-faq-answer-1" role="region" aria-labelledby="crm-faq-question-1" inert>
+                        <div><p>Reklam ajansları, medya sahipleri ve medya planlama firmalarının iş süreçlerini merkezi olarak yönetmelerine yönelik tasarlanmıştır.</p></div>
+                    </div>
+                </div>
+                            <div class="crm-faq-item">
+                    <h3>
+                        <button type="button" id="crm-faq-question-2" aria-controls="crm-faq-answer-2" aria-expanded="false">
+                            <span>Hangi süreçleri tek platformdan yönetebilirim?</span><span class="crm-faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="crm-faq-answer" id="crm-faq-answer-2" role="region" aria-labelledby="crm-faq-question-2" inert>
+                        <div><p>Müşteri ilişkileri, reklam envanteri, satış, teklif, rezervasyon, kampanya, operasyon, raporlama ve analiz süreçlerini tek platform üzerinden yönetebilirsiniz.</p></div>
+                    </div>
+                </div>
+                            <div class="crm-faq-item">
+                    <h3>
+                        <button type="button" id="crm-faq-question-3" aria-controls="crm-faq-answer-3" aria-expanded="false">
+                            <span>Yapay zekâ desteği ne sağlar?</span><span class="crm-faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="crm-faq-answer" id="crm-faq-answer-3" role="region" aria-labelledby="crm-faq-question-3" inert>
+                        <div><p>Yapay zekâ desteği, verilerin anlamlandırılmasını, satış fırsatlarının değerlendirilmesini ve veri odaklı karar alma süreçlerinin desteklenmesini amaçlar.</p></div>
+                    </div>
+                </div>
+                            <div class="crm-faq-item">
+                    <h3>
+                        <button type="button" id="crm-faq-question-4" aria-controls="crm-faq-answer-4" aria-expanded="false">
+                            <span>Sistemi mobil cihazlardan kullanabilir miyim?</span><span class="crm-faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="crm-faq-answer" id="crm-faq-answer-4" role="region" aria-labelledby="crm-faq-question-4" inert>
+                        <div><p>Mobil cihaz desteği ve erişim seçenekleri hakkında detaylı bilgi almak için ekibimizle iletişime geçebilirsiniz.</p></div>
+                    </div>
+                </div>
+                            <div class="crm-faq-item">
+                    <h3>
+                        <button type="button" id="crm-faq-question-5" aria-controls="crm-faq-answer-5" aria-expanded="false">
+                            <span>Demo talebinde nasıl bulunabilirim?</span><span class="crm-faq-icon" aria-hidden="true"></span>
+                        </button>
+                    </h3>
+                    <div class="crm-faq-answer" id="crm-faq-answer-5" role="region" aria-labelledby="crm-faq-question-5" inert>
+                        <div><p>Demo talep formu üzerinden iletişim bilgilerinizi paylaşarak Açıkhavada CRM hakkında detaylı bilgi ve ürün tanıtımı talep edebilirsiniz.</p></div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</section>
+<script defer src="assets/js/faq.js"></script>
+
+    <section class="crm-demo" id="demo-talebi" aria-labelledby="crm-demo-title">
+    <div class="crm-shell crm-demo-layout">
+        <div class="crm-demo-copy">
+            <p class="crm-kicker">DEMO TALEBİ</p>
+            <h2 id="crm-demo-title">Açıkhava reklamcılığında <span>yeni bir döneme başlayın.</span></h2>
+            <p>Açıkhavada CRM ile tanışın. İş süreçlerinizi nasıl tek platformdan yönetebileceğinizi keşfedin ve işletmenize özel çözümler hakkında bilgi alın.</p>
+            <ul>
+                                    <li><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>İşletmenize özel ürün tanıtımı</li>
+                                    <li><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>CRM özelliklerini yakından keşfetme</li>
+                                    <li><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>İhtiyaçlarınıza yönelik çözüm değerlendirmesi</li>
+                            </ul>
+        </div>
+
+        <form class="crm-demo-form" method="post" novalidate aria-labelledby="crm-demo-form-title" aria-describedby="crm-demo-availability">
+            <div class="crm-demo-form-intro">
+                <h3 id="crm-demo-form-title">Demo Talep Edin</h3>
+                <p>Bilgilerinizi paylaşın, ekibimiz sizinle iletişime geçsin.</p>
+            </div>
+                            <div class="crm-demo-field">
+                    <label for="crm-demo-name">Ad Soyad <span aria-hidden="true">*</span></label>
+                    <input id="crm-demo-name" name="name" type="text" autocomplete="name"
+                        required data-required-message="Adınızı ve soyadınızı girin." aria-describedby="crm-demo-name-error">
+                    <p class="crm-demo-error" id="crm-demo-name-error"></p>
+                </div>
+                            <div class="crm-demo-field">
+                    <label for="crm-demo-company">Firma Adı <span aria-hidden="true">*</span></label>
+                    <input id="crm-demo-company" name="company" type="text" autocomplete="organization"
+                        required data-required-message="Firma adını girin." aria-describedby="crm-demo-company-error">
+                    <p class="crm-demo-error" id="crm-demo-company-error"></p>
+                </div>
+                            <div class="crm-demo-field">
+                    <label for="crm-demo-email">Kurumsal E-posta <span aria-hidden="true">*</span></label>
+                    <input id="crm-demo-email" name="email" type="email" autocomplete="email"
+                        required data-required-message="Kurumsal e-posta adresinizi girin." aria-describedby="crm-demo-email-error">
+                    <p class="crm-demo-error" id="crm-demo-email-error"></p>
+                </div>
+                            <div class="crm-demo-field">
+                    <label for="crm-demo-phone">Telefon Numarası <small>(isteğe bağlı)</small></label>
+                    <input id="crm-demo-phone" name="phone" type="tel" autocomplete="tel"
+                        aria-describedby="crm-demo-phone-error">
+                    <p class="crm-demo-error" id="crm-demo-phone-error"></p>
+                </div>
+                        <div class="crm-demo-field crm-demo-full">
+                <label for="crm-demo-sector">Faaliyet Alanı <span aria-hidden="true">*</span></label>
+                <select id="crm-demo-sector" name="sector" required data-required-message="Faaliyet alanınızı seçin." aria-describedby="crm-demo-sector-error">
+                    <option value="">Faaliyet alanı seçin</option>
+                    <option>Reklam Ajansı</option><option>Medya Sahibi</option><option>Medya Planlama Firması</option><option>Reklamveren</option><option>Diğer</option>                </select>
+                <p class="crm-demo-error" id="crm-demo-sector-error"></p>
+            </div>
+            <div class="crm-demo-field crm-demo-full">
+                <label for="crm-demo-message">Mesajınız <small>(isteğe bağlı)</small></label>
+                <textarea id="crm-demo-message" name="message" rows="3"></textarea>
+            </div>
+            <div class="crm-demo-form-notes crm-demo-full">
+                <p><strong>Kişisel verilerin işlenmesi</strong> · KVKK aydınlatma metni henüz yayımlanmadı.</p>
+                <p id="crm-demo-availability">Gönderim bağlantısı henüz hazır değil. Bu form yalnızca alanları doğrular.</p>
+            </div>
+            <button class="crm-demo-submit crm-demo-full" type="submit" disabled>
+                Demo Talep Et <span aria-hidden="true">→</span>
+            </button>
+            <p class="crm-demo-status crm-demo-full" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+<script defer src="assets/js/demo-request.js"></script>
 </main>
-<footer class="site-footer" data-header-tone="dark">
-    <div class="footer-top"><a class="brand" href="./#top" aria-label="Açıkhavada — başa dön">açıkhava<span class="brand-ending">da</span></a><nav aria-label="Alt menü"><a href="./#top">Anasayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="./#calismalar">Çalışmalarımız</a><a href="blog.html">Blog</a><a href="iletisim.html">İletişim</a></nav><div class="footer-social"><span>Instagram <small>Yakında</small></span><span>LinkedIn <small>Yakında</small></span></div></div>
-    <div class="footer-bottom"><span>© 2026 AÇIKHAVADA</span><span>HAYAT DIŞARIDA.</span><a href="./#top">BAŞA DÖN ↑</a></div>
+<footer class="site-footer">
+    <div class="crm-shell crm-footer">
+        <div class="crm-footer-top">
+            <a class="brand" href="./#top" aria-label="Açıkhavada CRM ana sayfa">açıkhavada<span class="crm-brand-label">CRM</span></a>
+            <nav aria-label="Alt menü"><a href="./#top">Ana Sayfa</a><a href="./#sistem-nasil-calisir">Ürün</a><a href="./#satis-dongusu">Özellikler</a><a href="./#kimler-icin">Çözümler</a><a href="hakkimizda.html">Hakkımızda</a><a href="blog.html">Blog</a><a href="iletisim.html">İletişim</a></nav>
+            <a class="crm-footer-email" href="mailto:iletisim@acikhavada.com">iletisim@acikhavada.com</a>
+        </div>
+        <div class="crm-footer-bottom"><span>© 2026 Açıkhavada CRM</span><a href="./#top">Ana sayfaya dön</a></div>
+    </div>
 </footer>
 </body>
 </html>

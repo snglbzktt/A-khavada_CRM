@@ -4,16 +4,9 @@
   const toggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#main-navigation');
   const motionButton = document.querySelector('.motion-toggle');
-  const video = document.querySelector('.hero video');
+  const hero = document.querySelector('.crm-hero');
+  const video = hero?.querySelector('video');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const brandMarquee = document.querySelector('.brand-marquee');
-  const brandToggle = document.querySelector('.brand-marquee-toggle');
-  brandToggle?.addEventListener('click', () => {
-    const paused = brandMarquee.classList.toggle('is-paused');
-    brandToggle.setAttribute('aria-pressed', String(paused));
-    brandToggle.setAttribute('aria-label', paused ? 'Logo akışını başlat' : 'Logo akışını durdur');
-    brandToggle.innerHTML = paused ? 'Başlat <span aria-hidden="true">▶</span>' : 'Durdur <span aria-hidden="true">Ⅱ</span>';
-  });
   const mobile = window.matchMedia('(max-width: 767px)');
   let menuOpen = false;
   let manualPause = false;
@@ -44,13 +37,8 @@
   }
   document.addEventListener('visibilitychange', syncContentVideos);
   let motionContext;
-  let previousScroll = window.scrollY;
-  let directionDistance = 0;
-  const setPanel = open => {
-    header.classList.toggle('panel-open', open);
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Menüyü kapat' : 'Menüyü aç');
-  };
+  const menuBreakpoint = window.matchMedia('(max-width: 1000px)');
+  const headerDemo = header.querySelector('.crm-header-demo');
   const setMenu = (open, restoreFocus = false) => {
     menuOpen = open;
     document.body.classList.toggle('menu-open', open);
@@ -61,27 +49,18 @@
     if (open) nav.querySelector('a').focus();
     else if (restoreFocus) toggle.focus();
   };
-  toggle.addEventListener('click', () => {
-    if (mobile.matches) setMenu(!menuOpen, true);
-    else setPanel(!header.classList.contains('panel-open'));
-  });
-  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    if (!mobile.matches) setPanel(false);
+  toggle.addEventListener('click', () => setMenu(!menuOpen, true));
+  header.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
     if (!menuOpen) return;
     setMenu(false);
     const samePage = link.pathname === window.location.pathname;
     const target = samePage && link.hash ? document.getElementById(decodeURIComponent(link.hash.slice(1))) : null;
     if (target) { target.tabIndex = -1; target.focus({ preventScroll: true }); }
   }));
-  header.querySelectorAll('.brand, .panel-home').forEach(link => link.addEventListener('click', () => { setMenu(false); setPanel(false); }));
   document.addEventListener('pointerdown', event => {
-    if (!mobile.matches && !header.contains(event.target)) setPanel(false);
+    if (menuOpen && !header.contains(event.target)) setMenu(false, true);
   });
   document.addEventListener('keydown', event => {
-    if (!mobile.matches && event.key === 'Escape' && header.classList.contains('panel-open')) {
-      setPanel(false);
-      toggle.focus();
-    }
     if (!menuOpen) return;
     if (event.key === 'Escape') setMenu(false, true);
     if (event.key === 'Tab') {
@@ -91,44 +70,28 @@
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     }
   });
-  mobile.addEventListener('change', () => {
+  menuBreakpoint.addEventListener('change', () => {
     setMenu(false);
-    setPanel(false);
-    header.classList.remove('is-compact', 'header-hidden');
-    header.inert = false;
-    previousScroll = window.scrollY;
-    directionDistance = 0;
-    updateHeader();
+    if (document.activeElement === toggle) headerDemo.focus();
   });
-  const sections = [...document.querySelectorAll('[data-header-tone]')];
-  const targets = [...document.querySelectorAll('main > section[data-nav-section]')];
+  const homePath = path => path.replace(/index\.(?:php|html)$/, '');
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href]');
+    if (event.defaultPrevented || !link || link.origin !== location.origin ||
+        homePath(link.pathname) !== homePath(location.pathname) || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const target = document.getElementById(link.hash.slice(1));
+    if (!target?.hasAttribute('data-nav-section')) return;
+
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ behavior: reduced.matches ? 'instant' : 'smooth', block: 'start' });
+  });
+  const targets = [...document.querySelectorAll('main > section[data-nav-section], main > section > [data-nav-section]')];
   let queued = false;
   const updateHeader = () => {
-    const scroll = Math.max(0, window.scrollY);
-    const delta = scroll - previousScroll;
-    directionDistance = Math.sign(delta) === Math.sign(directionDistance) ? directionDistance + delta : delta;
-    if (!mobile.matches) {
-      if (scroll < 96) {
-        header.classList.remove('is-compact', 'header-hidden');
-        setPanel(false);
-      } else {
-        header.classList.add('is-compact');
-        if (directionDistance < -14) {
-          header.classList.remove('header-hidden');
-          setPanel(true);
-          directionDistance = 0;
-        } else if (directionDistance > 14 && !header.contains(document.activeElement)) {
-          header.classList.add('header-hidden');
-          setPanel(false);
-          directionDistance = 0;
-        }
-      }
-      header.inert = header.classList.contains('header-hidden');
-    }
-    previousScroll = scroll;
-    const edge = mobile.matches ? 40 : 48;
-    const current = sections.find(section => { const r = section.getBoundingClientRect(); return r.top <= edge && r.bottom > edge; });
-    header.dataset.tone = current?.dataset.headerTone || 'light';
     header.classList.toggle('is-scrolled', window.scrollY > 30);
     const active = targets.filter(section => section.getBoundingClientRect().top <= 176).pop();
     nav.querySelectorAll('a').forEach(link => {
@@ -146,51 +109,50 @@
   window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(updateHeader); } }, { passive: true });
   window.addEventListener('resize', updateHeader);
   updateHeader();
+  let heroVisible = true;
+  const syncHeroVideo = () => {
+    if (!video) return;
+    if (!heroVisible || document.hidden || reduced.matches || manualPause) video.pause();
+    else video.play().catch(() => {});
+  };
+  if (video && 'IntersectionObserver' in window) {
+    const heroObserver = new IntersectionObserver(([entry]) => {
+      heroVisible = entry.isIntersecting;
+      syncHeroVideo();
+    });
+    heroObserver.observe(video);
+  }
+  document.addEventListener('visibilitychange', syncHeroVideo);
   const setupMotion = () => {
     motionContext?.revert();
     const paused = reduced.matches || manualPause;
     syncContentVideos();
-    document.body.classList.toggle('motion-paused', paused);
     if (motionButton) {
       motionButton.setAttribute('aria-pressed', String(paused));
-      motionButton.textContent = paused ? 'Hareketi başlat ↗' : 'Hareketi durdur Ⅱ';
+      motionButton.textContent = paused ? 'Hareketi başlat' : 'Hareketi durdur';
       motionButton.hidden = reduced.matches;
     }
-    if (video?.querySelector('source')) {
-      if (paused) video.pause();
-      else video.play().catch(() => {});
-    }
+    syncHeroVideo();
     if (paused || !window.gsap || !window.ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
     motionContext = gsap.context(() => {
-      if (video) {
+      if (hero) {
         gsap.from('.hero h1 .text-mask > span', { yPercent: 110, duration: 1.25, stagger: .13, ease: 'power3.out', clearProps: 'transform' });
-        gsap.from('.hero-kicker, .scroll-link', { opacity: 0, duration: 1, delay: .35, clearProps: 'opacity' });
+        gsap.from('.hero-kicker, .crm-hero-actions', { opacity: 0, duration: 1, delay: .35, clearProps: 'opacity' });
       }
-      gsap.utils.toArray('.reveal').forEach(element => {
-        gsap.from(element, { y: 32, opacity: 0, duration: .95, ease: 'power3.out', clearProps: 'all', scrollTrigger: { trigger: element, start: 'top 94%', once: true } });
-      });
-      gsap.utils.toArray('.media-reveal').forEach(element => {
-        gsap.from(element, { opacity: .3, y: 35, duration: 1.1, ease: 'power3.out', clearProps: 'all', scrollTrigger: { trigger: element, start: 'top 94%', once: true } });
-      });
-      gsap.utils.toArray('.contact-page-hero, .contact.section-pad').forEach(section => {
-        const standalone = section.classList.contains('contact-page-hero');
-        section.querySelectorAll('.contact-parallax-line').forEach((line, index) => {
+      const contactHero = document.querySelector('.contact-page-hero');
+      if (contactHero) {
+        contactHero.querySelectorAll('.contact-parallax-line').forEach((line, index) => {
           const distance = (mobile.matches ? 4 : 18) * (index === 1 ? -1 : 1);
-          gsap.fromTo(line, { x: standalone ? 0 : -distance }, {
+          gsap.fromTo(line, { x: 0 }, {
             x: distance, ease: 'none',
-            scrollTrigger: { trigger: section, start: standalone ? 'top top' : 'top bottom', end: 'bottom top', scrub: .8, invalidateOnRefresh: true }
+            scrollTrigger: { trigger: contactHero, start: 'top top', end: 'bottom top', scrub: .8, invalidateOnRefresh: true }
           });
         });
-        const title = section.querySelector('.contact-page-heading h1');
+        const title = contactHero.querySelector('.contact-page-heading h1');
         if (title) gsap.fromTo(title, { y: 0 }, {
           y: mobile.matches ? -12 : -55, ease: 'none',
-          scrollTrigger: { trigger: section, start: 'top top', end: 'bottom top', scrub: 1, invalidateOnRefresh: true }
-        });
-      });
-      if (!mobile.matches) {
-        gsap.utils.toArray('.statement h2 span').forEach((line, i) => {
-          gsap.fromTo(line, { x: i % 2 ? 24 : -16 }, { x: i % 2 ? -24 : 16, ease: 'none', scrollTrigger: { trigger: '.statement', start: 'top bottom', end: 'bottom top', scrub: 1 } });
+          scrollTrigger: { trigger: contactHero, start: 'top top', end: 'bottom top', scrub: 1, invalidateOnRefresh: true }
         });
       }
     });

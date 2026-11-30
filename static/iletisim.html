@@ -3,40 +3,37 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#FEF2DC">
     <meta name="description" content="Birlikte görünür olalım. Açıkhavada ile iletişime geçin: 0544 452 05 71 — iletisim@acikhavada.com.">
     <meta property="og:title" content="İletişim — Açıkhavada">
     <meta property="og:description" content="Birlikte görünür olalım. Açıkhavada ile iletişime geçin: 0544 452 05 71 — iletisim@acikhavada.com.">
     <meta property="og:type" content="website">
     <title>İletişim — Açıkhavada</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/crm.css">
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
     <script defer src="assets/js/main.js"></script>
 </head>
 <body class="contact-page-body">
 <a class="skip-link" href="#main">İçeriğe geç</a>
-<header class="site-header" data-tone="dark">
-    <a class="brand" href="./#top" aria-label="Açıkhavada — ana sayfa">
-                    <span class="brand-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 380" fill="none">
-  <path fill="currentColor" d="M54 0 0 54v162l54 54V0Z"/>
-  <path fill="#404040" d="M54 0h264v54H54z"/>
-  <path fill="currentColor" d="m318 0 54 54v270l-54 54V0Z"/>
-  <path fill="#ed220d" d="M54 216h216l-54 54H54v-54Z"/>
-</svg>
-</span>
-                <span>açıkhava<span class="brand-ending">da</span><span class="brand-dot">®</span></span>
-    </a>
-    <a class="panel-home" href="./#top">ANA SAYFA</a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Menüyü aç"><span></span><span></span></button>
-    <nav id="main-navigation" aria-label="Ana menü">
-        <a href="./#top">Anasayfa</a>
-        <a href="hakkimizda.html">Hakkımızda</a>
-        <a href="./#calismalar">Çalışmalarımız</a>
-        <a href="blog.html">Blog</a><a href="iletisim.html" aria-current="page">İletişim<span aria-hidden="true"> ↗</span></a>
-        <div class="panel-channels"><span>SOSYAL</span><p>INSTAGRAM <small>Yakında</small></p><p>LINKEDIN <small>Yakında</small></p></div>
-        <span class="mobile-menu-note">Şehrin görünen yüzü.</span>
-    </nav>
+<header class="site-header">
+    <div class="crm-shell crm-header">
+        <a class="brand" href="./#top" aria-label="Açıkhavada CRM ana sayfa">
+            <span class="crm-brand-symbol" aria-hidden="true"></span>açıkhavada<span class="crm-brand-label">CRM</span>
+        </a>
+        <nav id="main-navigation" aria-label="Ana menü">
+                            <a href="./#top">Ana Sayfa</a>
+                            <a href="./#sistem-nasil-calisir">Ürün</a>
+                            <a href="./#satis-dongusu">Özellikler</a>
+                            <a href="./#kimler-icin">Çözümler</a>
+                            <a href="hakkimizda.html">Hakkımızda</a>
+                            <a href="blog.html">Blog</a>
+                            <a href="iletisim.html" aria-current="page">İletişim</a>
+                    </nav>
+        <a class="crm-button crm-header-demo" href="./#demo-talebi">Demo Talep Et</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Menüyü aç"><span></span><span></span></button>
+    </div>
 </header>
 <main id="main" class="contact-page">
     <section class="contact-page-hero" id="top" data-header-tone="dark" aria-labelledby="contact-title">
@@ -45,13 +42,13 @@
     </section>
 
     <section class="contact-company" id="bilgiler" data-header-tone="dark" aria-label="Şirket ve iletişim bilgileri">
-        <div><h2 class="eyebrow">ŞİRKET</h2><p>AÇIKHAVADA ART MEDYA PLANLAMA<br>VE SATIN ALMA HİZMETLERİ LTD. ŞTİ.</p></div>
-        <div><h2 class="eyebrow">ADRES</h2><address>İ.Ü. Entertech Teknokent<br>Sarıgül Sok. No:35/3/24<br>Avcılar / İstanbul</address></div>
+        <div><h2 class="eyebrow">ŞİRKET</h2><p>AÇIKHAVADA ART MEDYA PLANLAMA<br> VE SATIN ALMA HİZMETLERİ LTD. ŞTİ.</p></div>
+        <div><h2 class="eyebrow">ADRES</h2><address>İ.Ü. Entertech Teknokent<br> Sarıgül Sok. No: 35/3/24<br> Avcılar / İstanbul</address></div>
         <div><h2 class="eyebrow">İLETİŞİM</h2><a href="tel:05444520571">0544 452 05 71 <span aria-hidden="true">↗</span></a><a href="mailto:iletisim@acikhavada.com">iletisim@acikhavada.com <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <section class="contact-form-section" data-header-tone="dark" aria-labelledby="contact-form-title">
-        <div class="contact-form-intro"><p class="eyebrow">BİR FİKİRLE BAŞLAR.</p><h2 id="contact-form-title">Sizi dinliyoruz<span class="red">.</span></h2><p>Markanızdan, fikrinizden, şehirde bırakmak istediğiniz izden bahsedin.</p><p id="contact-form-help" class="contact-form-help">Form, e-posta uygulamanızda bir mesaj taslağı açar. Göndermeden önce mesajınızı gözden geçirebilirsiniz.</p></div>
+        <div class="contact-form-intro"><p class="eyebrow">BİR FİKİRLE BAŞLAR.</p><h2 id="contact-form-title">Sizi dinliyoruz<span class="red">.</span></h2><p>Demo talebinizi veya iletişim konunuzu bize iletin.</p><p id="contact-form-help" class="contact-form-help">Form, e-posta uygulamanızda bir mesaj taslağı açar. Göndermeden önce mesajınızı gözden geçirebilirsiniz.</p></div>
         <form class="contact-inquiry-form" id="contact-form" action="mailto:iletisim@acikhavada.com" method="post" enctype="text/plain" aria-describedby="contact-form-help">
             <div class="contact-field"><label for="contact-name">Ad Soyad <span aria-hidden="true">*</span></label><input id="contact-name" name="name" autocomplete="name" required maxlength="120" placeholder="Adınız ve soyadınız"></div>
             <div class="contact-field"><label for="contact-email">E-posta <span aria-hidden="true">*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="ornek@firma.com"></div>
@@ -64,9 +61,15 @@
     </section>
 </main>
 
-<footer class="site-footer" data-header-tone="dark">
-    <div class="footer-top"><a class="brand" href="./#top" aria-label="Açıkhavada — başa dön">açıkhava<span class="brand-ending">da</span></a><nav aria-label="Alt menü"><a href="./#top">Anasayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="./#calismalar">Çalışmalarımız</a><a href="blog.html">Blog</a><a href="iletisim.html">İletişim</a></nav><div class="footer-social"><span>Instagram <small>Yakında</small></span><span>LinkedIn <small>Yakında</small></span></div></div>
-    <div class="footer-bottom"><span>© 2026 AÇIKHAVADA</span><span>HAYAT DIŞARIDA.</span><a href="./#top">BAŞA DÖN ↑</a></div>
+<footer class="site-footer">
+    <div class="crm-shell crm-footer">
+        <div class="crm-footer-top">
+            <a class="brand" href="./#top" aria-label="Açıkhavada CRM ana sayfa">açıkhavada<span class="crm-brand-label">CRM</span></a>
+            <nav aria-label="Alt menü"><a href="./#top">Ana Sayfa</a><a href="./#sistem-nasil-calisir">Ürün</a><a href="./#satis-dongusu">Özellikler</a><a href="./#kimler-icin">Çözümler</a><a href="hakkimizda.html">Hakkımızda</a><a href="blog.html">Blog</a><a href="iletisim.html">İletişim</a></nav>
+            <a class="crm-footer-email" href="mailto:iletisim@acikhavada.com">iletisim@acikhavada.com</a>
+        </div>
+        <div class="crm-footer-bottom"><span>© 2026 Açıkhavada CRM</span><a href="./#top">Ana sayfaya dön</a></div>
+    </div>
 </footer>
 </body>
 </html>
